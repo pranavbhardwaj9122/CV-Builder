@@ -1,0 +1,157 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #334;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#main {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    gap: 20px; /* Space between form and preview */
+}
+
+#form-section {
+    flex: 1; /* Takes half the width */
+    padding: 20px;
+    border-right: 1px solid #ddd; /* Separator line */
+}
+
+#cv-preview {
+    flex: 1; /* Takes half the width */
+    padding: 20px;
+    display: none; /* Hidden until generated */
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #007bff;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Resume-style preview */
+.resume {
+    max-width: 100%; /* Fits within half-screen */
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-family: 'Times New Roman', serif;
+    line-height: 1.5;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.resume-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #007bff;
+}
+
+.resume-header p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.resume-section {
+    margin-bottom: 20px;
+}
+
+.resume-section h2 {
+    font-size: 16px;
+    color: #007bff;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.resume-section p {
+    margin: 0;
+    text-align: justify;
+}
+
+.resume-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    margin-top: 20px;
+}
+
+/* Mobile responsiveness: Stack vertically on small screens */
+@media (max-width: 768px) {
+    #main {
+        flex-direction: column;
+        gap: 0;
+    }
+    #form-section {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+    }
+    #cv-preview {
+        padding-top: 20px;
+    }
+}

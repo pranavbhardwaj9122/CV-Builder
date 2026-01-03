@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple CV Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>CV Builder </h1>
+        <p>Fill in your details below.</p>
+    </header>
+    
+    <main id="main">
+        <section id="form-section">
+            <form id="cv-form">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                    
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" required>
+                    
+                    <label for="address">Address (Optional):</label>
+                    <input type="text" id="address">
+                
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Professional Summary</legend>
+                    <textarea id="summary" placeholder="e.g., Experienced software engineer with 5+ years in web development..." rows="3"></textarea>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Education</legend>
+                    <textarea id="education" placeholder="e.g., Bachelor's in Computer Science, University Name, 2018-2022" rows="4"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic Experience</legend>
+                    <textarea id="academic" placeholder="e.g , Currentely having 8 cgpa ",rows="4"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Work Experience</legend>
+                    <textarea id="experience" placeholder="e.g., Software Engineer at XYZ Corp, 2022-Present: Developed web apps..." rows="4"></textarea>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Skills</legend>
+                    <textarea id="skills" placeholder="e.g., JavaScript, Python, Team Leadership" rows="4"></textarea>
+                </fieldset>
+
+                 <fieldset>
+                    <legend>Certificates</legend>
+                    <textarea id="certificates" placeholder="e.g., completed somes certificates courses..." rows="4"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Languages</legend>
+                    <textarea id="languages" placeholder="e.g., English, french, italian,japaness..." rows="4"></textarea>
+                </fieldset>
+                
+                <button type="button" id="generate">Generate CV Preview</button>
+            </form>
+        </section>
+        
+        <section id="cv-preview" style="display: none;">
+            <div id="cv-content" class="resume">
+                <header class="resume-header">
+                    <h1 id="preview-name"></h1>
+                    <p id="preview-contact"></p>
+                </header>
+                
+                <section class="resume-section">
+                    <h2>Professional Summary</h2>
+                    <p id="preview-summary"></p>
+                </section>
+                
+                <section class="resume-section">
+                    <h2>Education</h2>
+                    <p id="preview-education"></p>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Academic Experience</h2>
+                    <p id="preview-academic"></p>
+                </section>
+                
+                <section class="resume-section">
+                    <h2>Work Experience</h2>
+                    <p id="preview-experience"></p>
+                </section>
+                
+                <section class="resume-section">
+                    <h2>Skills</h2>
+                    <p id="preview-skills"></p>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Certificates</h2>
+                    <p id="preview-certificates"></p>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Languages</h2>
+                    <p id="preview-languages"></p>
+                </section>
+            </div>
+            <div class="resume-actions">
+                <button id="fullscreen-btn">Fullscreen Preview</button>
+                <button id="download">Download as PDF</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
